@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Your 2 a.m. 'quick question' ping is why "
-    "final_v7_REAL exists."
+    "Congrats: your 2 a.m. 'quick question' ping turned final_v7 into "
+    "final_v7_REAL_FINAL, and somehow I'm the one who lacks urgency."
 )
 
 
